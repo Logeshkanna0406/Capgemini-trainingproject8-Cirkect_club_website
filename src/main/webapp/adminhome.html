@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f9b0f,#2c5364);
+    min-height:100vh;
+}
+
+.header{
+
+    width:100%;
+    background:#006400;
+    color:white;
+    padding:20px;
+    text-align:center;
+    font-size:32px;
+    font-weight:bold;
+
+}
+
+.welcome{
+
+    text-align:center;
+    color:white;
+    font-size:28px;
+    margin-top:30px;
+
+}
+
+.container{
+
+    width:900px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+
+}
+
+.card{
+
+    background:white;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+
+}
+
+.card h2{
+
+    color:#006400;
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    color:gray;
+    margin-bottom:25px;
+
+}
+
+.card a{
+
+    text-decoration:none;
+    background:#0f9b0f;
+    color:white;
+    padding:10px 25px;
+    border-radius:8px;
+    display:inline-block;
+    font-size:18px;
+
+}
+
+.card a:hover{
+
+    background:#0b7d0b;
+
+}
+
+.logout{
+
+    text-align:center;
+    margin:40px;
+
+}
+
+.logout a{
+
+    text-decoration:none;
+    background:red;
+    color:white;
+    padding:12px 35px;
+    border-radius:8px;
+    font-size:18px;
+
+}
+
+.logout a:hover{
+
+    background:darkred;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+🏏 Tamil Nadu Cricket Club
+
+</div>
+
+<div class="welcome">
+
+Welcome Admin
+
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h2>➕ Add Match</h2>
+
+<p>Add a new cricket match.</p>
+
+<a href="addform.html">Open</a>
+
+</div>
+
+<div class="card">
+
+<h2> Edit Matches</h2>
+
+<p>Edit  scheduled matches.</p>
+
+<a href="edit">Open</a>
+
+</div>
+
+<div class="card">
+
+<h2>🎟 Ticket Bookings</h2>
+
+<p>See all booked tickets.</p>
+
+<a href="bookedtickets">Open</a>
+
+</div>
+
+<div class="card">
+
+<h2>📊 Reports</h2>
+
+<p>View total tickets booked.</p>
+
+<a href="reports">Open</a>
+
+</div>
+
+</div>
+
+<div class="logout">
+
+<a href="logout">Logout</a>
+
+</div>
+
+</body>
+</html>
